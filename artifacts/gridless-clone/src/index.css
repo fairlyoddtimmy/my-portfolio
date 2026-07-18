@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Oi', Georgia, serif;
+  --font-script: 'Playfair Display', serif;
+}
+
+:root {
+  --background: #e8e8e8;
+  --foreground: #1a1a1a;
+  --primary: #1a1a1a;
+  --primary-foreground: #ffffff;
+  --accent: #E35A2B;
+  --accent-foreground: #ffffff;
+}
+
+.dark {
+  --background: #e8e8e8;
+  --foreground: #1a1a1a;
+  --primary: #1a1a1a;
+  --primary-foreground: #ffffff;
+  --accent: #E35A2B;
+  --accent-foreground: #ffffff;
+}
+
+@layer base {
+  html, body, #root {
+    @apply bg-[#e8e8e8] text-[#1a1a1a] font-sans antialiased min-h-screen;
+    background-color: #e8e8e8;
+  }
+}
